@@ -1,3 +1,7 @@
+## 1.1.1
+
+  - Released to fix errors in the README on the npm site
+
 ## 1.1.0
 
   - Arrays can now be checked for primality
