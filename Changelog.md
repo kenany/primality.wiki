@@ -1,3 +1,10 @@
+## 1.2.0
+
+  - Added `areTwinPrimes` and `areSexyPrimes` functions
+  - Inline variable initialization when parsing arrays
+  - Updated the `isNaN` private function
+  - Changed the IIFE
+
 ## 1.1.1
 
   - Released to fix errors in the README on the npm site
