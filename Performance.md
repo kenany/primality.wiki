@@ -5,8 +5,6 @@ All benchmarks are done in Node.js v0.8.16
 ## Current algorithm
 
 ```bash
-$ node --version
-v0.8.16
 $ node perf/index.js
 integer x 349,278 ops/sec ±0.37% (95 runs sampled)
 integerArray x 335,076 ops/sec ±0.71% (98 runs sampled)
