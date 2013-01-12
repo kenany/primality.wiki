@@ -10,4 +10,4 @@ stringArray x 51,469 ops/sec ±0.47% (100 runs sampled)
 Fastest is integer
 ```
 
-![Chart](http://ompldr.org/vaDFoag)
+![Chart](http://ompldr.org/vaDFobA)
