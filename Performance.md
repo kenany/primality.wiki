@@ -18,7 +18,7 @@ Fastest is integer
 
 The results here should be expected. Since strings need to be coerced, they take the longest.
 
-## numbers.js' algorithm
+## numbers.js' `prime.simple`
 
 Using numbers.js' [`prime.simple`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/src/numbers.js#L1722-1735) approach yields surprising results.
 
@@ -35,3 +35,17 @@ Fastest is stringArray
 ![Chart](http://ompldr.org/vaDFxaA)
 
 Now, the `stringArray` test is the fastest.
+
+## numbers.js' `prime.millerRabin`
+
+numbers.js' [`prime.millerRabin`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/src/numbers.js#L1779-1814) uses the [Miller–Rabin primality test](https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test).
+
+```bash
+$ node perf/index.js
+integer x 19,526 ops/sec ±0.24% (102 runs sampled)
+integerArray x 19,554 ops/sec ±0.33% (100 runs sampled)
+string x 5,121 ops/sec ±0.38% (94 runs sampled)
+stringArray x 4,264,030 ops/sec ±0.34% (94 runs sampled)
+
+Fastest is stringArray
+```
