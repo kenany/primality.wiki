@@ -51,3 +51,5 @@ stringArray x 4,264,030 ops/sec ±0.34% (94 runs sampled)
 
 Fastest is stringArray
 ```
+
+![Chart](http://ompldr.org/vaDFyMQ)
