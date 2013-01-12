@@ -16,6 +16,8 @@ Fastest is integer
 
 ![Chart](http://ompldr.org/vaDFobA)
 
+The results here should be expected. Since strings need to be coerced, they take the longest.
+
 ## numbers.js' algorithm
 
 Using numbers.js' [`prime.simple`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/src/numbers.js#L1722-1735) approach yields surprising results.
