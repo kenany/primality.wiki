@@ -11,3 +11,5 @@ Fastest is integer
 ```
 
 ![Chart](http://ompldr.org/vaDFobA)
+
+Margin of error used is the largest one out of the four tests.
