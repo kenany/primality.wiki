@@ -2,12 +2,12 @@
 $ node --version
 v0.8.16
 $ node perf/index.js
-primality(integer) x 355,162 ops/sec ±0.35% (86 runs sampled)
-primality(string) x 50,948 ops/sec ±0.41% (99 runs sampled)
-primality(integerArray) x 345,869 ops/sec ±3.27% (90 runs sampled)
-primality(stringArray) x 51,460 ops/sec ±0.16% (99 runs sampled)
+integer x 349,278 ops/sec ±0.37% (95 runs sampled)
+integerArray x 335,076 ops/sec ±0.71% (98 runs sampled)
+string x 50,793 ops/sec ±0.43% (97 runs sampled)
+stringArray x 51,469 ops/sec ±0.47% (100 runs sampled)
 
-Fastest is primality(integer)
+Fastest is integer
 ```
 
 ![Chart](http://i.imgur.com/cKLVs.png)
