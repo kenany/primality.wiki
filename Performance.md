@@ -16,9 +16,9 @@ Fastest is integer
 
 ![Chart](http://ompldr.org/vaDFobA)
 
-## Simpler approach
+## numbers.js' algorithm
 
-Using a different algorithm yields surprising results.
+Using numbers.js' [`prime.simple`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/src/numbers.js#L1722-1735) approach yields surprising results.
 
 ```javascript
 if (value === 1) return false;
