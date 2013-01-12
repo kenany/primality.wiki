@@ -1,3 +1,7 @@
+For the graphs shown below, the margin of error used is the largest one out of the four results that the graph is showing.
+
+## Current algorithm
+
 ```bash
 $ node --version
 v0.8.16
@@ -12,4 +16,33 @@ Fastest is integer
 
 ![Chart](http://ompldr.org/vaDFobA)
 
-Margin of error used is the largest one out of the four tests.
+## Simpler approach
+
+Using a different algorithm yields surprising results.
+
+```javascript
+if (value === 1) return false;
+else if (value === 2) return true;
+else if (value !== undefined) {
+  var start = 1,
+      valSqrt = Math.ceil(Math.sqrt(value));
+  while (++start <= valSqrt) {
+    if (value % start === 0) {
+      return false;
+    }
+  }
+  return true;
+}
+```
+
+```bash
+$ node perf/index.js
+integer x 111,429 ops/sec ±0.23% (95 runs sampled)
+integerArray x 110,143 ops/sec ±0.29% (103 runs sampled)
+string x 17,163 ops/sec ±0.18% (103 runs sampled)
+stringArray x 4,859,686 ops/sec ±0.64% (89 runs sampled)
+
+Fastest is stringArray
+```
+
+Now, the `stringArray` test is the fastest.
