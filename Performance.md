@@ -20,21 +20,6 @@ Fastest is integer
 
 Using numbers.js' [`prime.simple`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/src/numbers.js#L1722-1735) approach yields surprising results.
 
-```javascript
-if (value === 1) return false;
-else if (value === 2) return true;
-else if (value !== undefined) {
-  var start = 1,
-      valSqrt = Math.ceil(Math.sqrt(value));
-  while (++start <= valSqrt) {
-    if (value % start === 0) {
-      return false;
-    }
-  }
-  return true;
-}
-```
-
 ```bash
 $ node perf/index.js
 integer x 111,429 ops/sec ±0.23% (95 runs sampled)
