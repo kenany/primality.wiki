@@ -40,6 +40,8 @@ Now, the `stringArray` test is the fastest.
 
 numbers.js' [`prime.millerRabin`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/src/numbers.js#L1779-1814) uses the [Miller–Rabin primality test](https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test).
 
+I used the default value of `20` for `k`.
+
 ```bash
 $ node perf/index.js
 integer x 19,526 ops/sec ±0.24% (102 runs sampled)
