@@ -9,3 +9,5 @@ primality(stringArray) x 51,460 ops/sec ±0.16% (99 runs sampled)
 
 Fastest is primality(integer)
 ```
+
+![Chart](http://imgur.com/cKLVs)
