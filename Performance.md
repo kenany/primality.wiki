@@ -45,4 +45,6 @@ stringArray x 4,859,686 ops/sec ±0.64% (89 runs sampled)
 Fastest is stringArray
 ```
 
+![Chart](http://ompldr.org/vaDFxaA)
+
 Now, the `stringArray` test is the fastest.
