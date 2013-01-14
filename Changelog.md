@@ -2,7 +2,7 @@
 
   - Added `areCousinPrimes` function
   - Lo-Dash is now an __optional__ dependency
-  - Nissing semicolon
+  - Missing semicolon
 
 ## 1.2.0
 
