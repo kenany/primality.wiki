@@ -1,4 +1,12 @@
+## 1.3.0
+
+  - Added `areCousinPrimes` function
+  - Lo-Dash is now an __optional__ dependency
+  - Nissing semicolon
+
 ## 1.2.0
+
+**Bug:** `primality.VERSION` incorrectly returns `1.1.1` in this release
 
   - Added `areTwinPrimes` and `areSexyPrimes` functions
   - Inline variable initialization when parsing arrays
