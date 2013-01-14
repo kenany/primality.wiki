@@ -20,7 +20,7 @@ The results here should be expected. Since strings need to be coerced, they take
 
 ## numbers.js' `prime.simple`
 
-Using numbers.js' [`prime.simple`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/src/numbers.js#L1722-1735) approach yields surprising results.
+Using numbers.js' [`prime.simple`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/lib/numbers/prime.js#L24-43) approach yields surprising results.
 
 ```bash
 $ node perf/index.js
@@ -34,11 +34,9 @@ Fastest is stringArray
 
 ![Chart](http://ompldr.org/vaDFxaA)
 
-Now, the `stringArray` test is the fastest.
-
 ## numbers.js' `prime.millerRabin`
 
-numbers.js' [`prime.millerRabin`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/src/numbers.js#L1779-1814) uses the [Miller–Rabin primality test](https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test).
+numbers.js' [`prime.millerRabin`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/lib/numbers/prime.js#L79-122) uses the [Miller–Rabin primality test](https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test).
 
 I used the default value of `20` for `k`.
 
