@@ -4,7 +4,7 @@
 
 ## Current algorithm
 
-```bash
+``` bash
 $ node perf/index.js
 integer x 349,278 ops/sec ±0.37% (95 runs sampled)
 integerArray x 335,076 ops/sec ±0.71% (98 runs sampled)
@@ -22,7 +22,7 @@ The results here should be expected. Since strings need to be coerced, they take
 
 Using numbers.js' [`prime.simple`](https://github.com/sjkaliski/numbers.js/blob/f9d09781b583709b1d339e5677a7fc8196a378fd/lib/numbers/prime.js#L24-43) approach yields surprising results.
 
-```bash
+``` bash
 $ node perf/index.js
 integer x 111,429 ops/sec ±0.23% (95 runs sampled)
 integerArray x 110,143 ops/sec ±0.29% (103 runs sampled)
@@ -40,7 +40,7 @@ numbers.js' [`prime.millerRabin`](https://github.com/sjkaliski/numbers.js/blob/f
 
 I used the default value of `20` for `k`.
 
-```bash
+``` bash
 $ node perf/index.js
 integer x 19,526 ops/sec ±0.24% (102 runs sampled)
 integerArray x 19,554 ops/sec ±0.33% (100 runs sampled)
