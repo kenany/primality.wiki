@@ -1,4 +1,4 @@
-* For the graphs shown below, the margin of error used is the largest one out of the four results that the graph is showing.
+* For the graph shown below, the margin of error used is the largest one out of the four results that the graph is showing.
 * All benchmarks are done in Node.js v0.10.0
 
 ``` bash
