@@ -1,5 +1,4 @@
-* For the graph shown below, the margin of error used is the largest one out of the four results that the graph is showing.
-* Benchmarks were done in Node.js v0.10.0
+## node 0.10.0
 
 ``` bash
 $ node perf/index.js
@@ -10,4 +9,4 @@ numbers#millerRabin x 19,036 ops/sec ±0.96% (91 runs sampled)
 Fastest is primality
 ```
 
-![Chart](http://i.imgur.com/lAd2lF3.png)
+![node chart](http://i.imgur.com/lAd2lF3.png)
