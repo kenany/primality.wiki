@@ -1,3 +1,10 @@
+## 1.4.0
+
+  - Attempt to return `false` sooner when checking for primality
+  - Should work with browserify
+  - Update internal Lo-Dash API
+  - Prevent internal variable `_` from appearing as unused
+
 ## 1.3.0
 
   - Added `areCousinPrimes` function
