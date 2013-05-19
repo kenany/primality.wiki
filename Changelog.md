@@ -1,3 +1,8 @@
+## 1.5.0
+
+  - Wilson prime check (#6)
+  - Lo-Dash is not even an optional dependency anymore
+
 ## 1.4.0
 
   - Attempt to return `false` sooner when checking for primality
