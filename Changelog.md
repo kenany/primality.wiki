@@ -1,3 +1,7 @@
+## 1.5.1
+
+  - Repo maintenance
+
 ## 1.5.0
 
   - Wilson prime check (#6)
