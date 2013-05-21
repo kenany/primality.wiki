@@ -1,6 +1,6 @@
-## 1.5.1
+## 1.5.1-1.5.3
 
-  - Repo maintenance
+  - Repo maintenance. The git history in these tags is really messed up because of my attempts at having a Grunt task for tagging.
 
 ## 1.5.0
 
