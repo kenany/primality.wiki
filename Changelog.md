@@ -1,3 +1,7 @@
+## 1.5.6
+
+  - Halved file size by simplifying internal utility functions
+
 ## 1.5.5
 
   - Use this one. Not anything from 1.5.1 to 1.5.4
