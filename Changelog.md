@@ -1,3 +1,7 @@
+## 1.5.7
+
+  - `isWilsonPrime` now works with unknown Wilson primes
+
 ## 1.5.6
 
   - Halved file size by simplifying internal utility functions
