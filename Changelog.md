@@ -1,3 +1,7 @@
+## 1.5.8
+
+  - Outsource factorial function
+
 ## 1.5.7
 
   - `isWilsonPrime` now works with unknown Wilson primes
