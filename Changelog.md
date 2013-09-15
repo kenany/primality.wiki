@@ -1,3 +1,13 @@
+## 1.6.0
+
+  - [#11](https://github.com/KenanY/primality/issues/11): Added
+  `isWieferichPrime` function.
+  - [#13](https://github.com/KenanY/primality/issues/13): Fixed component
+  install issue.
+  - Slight performance boost by using a `while` loop instead of a `for` loop
+  when iterating through arrays.
+  - [#14](https://github.com/KenanY/primality/issues/14): lodash@2.0.0
+
 ## 1.5.9
 
   - factorial@0.0
