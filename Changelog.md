@@ -1,3 +1,8 @@
+Going forward releases will be documented in the package's `CHANGELOG.md` and [GitHub Releases](https://github.com/kenany/primality/releases).
+
+***
+
+
 ## 1.6.0
 
   - [#11](https://github.com/KenanY/primality/issues/11): Added
