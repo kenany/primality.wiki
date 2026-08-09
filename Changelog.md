@@ -1,4 +1,4 @@
-Going forward, releases will be documented in the package's `CHANGELOG.md` and [GitHub Releases](https://github.com/kenany/primality/releases).
+Going forward, releases will be documented in the package's [GitHub Releases](https://github.com/kenany/primality/releases).
 
 ***
 
